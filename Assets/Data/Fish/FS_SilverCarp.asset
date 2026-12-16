@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf2911aef06a64c8347b19c98fb1b0, type: 3}
+  m_Name: FS_SilverCarp
+  m_EditorClassIdentifier: Assembly-CSharp::NeedForFish.FishSpecies
+  key: SilverCarp
+  displayName: "\u0422\u043E\u043B\u0441\u0442\u043E\u043B\u043E\u0431\u0438\u043A"
+  prefab: {fileID: 4424923752436727362, guid: 64fde916d55febb4c919195f4d0f61f3, type: 3}
+  animator: {fileID: 9100000, guid: 99ebc92214ab8eb49968a6fa8da04700, type: 2}
+  modelLength: 1
+  smallKg: 4
+  bigKg: 8
+  condition: 12
+  pull: 0.8
+  stamina: 12
+  biteWindow: 1.8
+  jumpiness: 0.5

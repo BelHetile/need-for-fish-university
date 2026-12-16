@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf2911aef06a64c8347b19c98fb1b0, type: 3}
+  m_Name: FS_Carp
+  m_EditorClassIdentifier: Assembly-CSharp::NeedForFish.FishSpecies
+  key: Carp
+  displayName: "\u0421\u0430\u0437\u0430\u043D"
+  prefab: {fileID: 4086202440006723600, guid: 61a802e521615d048a5be7d90986f508, type: 3}
+  animator: {fileID: 9100000, guid: 93c74c1dc0f046643a7e8d4372868349, type: 2}
+  modelLength: 0.6
+  smallKg: 2
+  bigKg: 5
+  condition: 14
+  pull: 0.85
+  stamina: 12
+  biteWindow: 1.6
+  jumpiness: 0.1

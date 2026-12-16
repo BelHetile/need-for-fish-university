@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf2911aef06a64c8347b19c98fb1b0, type: 3}
+  m_Name: FS_Tench
+  m_EditorClassIdentifier: Assembly-CSharp::NeedForFish.FishSpecies
+  key: Tench
+  displayName: "\u041B\u0438\u043D\u044C"
+  prefab: {fileID: 6257944807159209087, guid: 8bfd39defd50ff947941a667499b728a, type: 3}
+  animator: {fileID: 9100000, guid: 3215d00e5c8cd2547929a131d5b52d57, type: 2}
+  modelLength: 0.4
+  smallKg: 0.6
+  bigKg: 1.6
+  condition: 14
+  pull: 0.5
+  stamina: 8
+  biteWindow: 1.9
+  jumpiness: 0

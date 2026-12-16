@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf2911aef06a64c8347b19c98fb1b0, type: 3}
+  m_Name: FS_Catfish
+  m_EditorClassIdentifier: Assembly-CSharp::NeedForFish.FishSpecies
+  key: Catfish
+  displayName: "\u0421\u043E\u043C"
+  prefab: {fileID: 3494586909453208036, guid: ce439b812a0c97345b3958b0a0da9aeb, type: 3}
+  animator: {fileID: 9100000, guid: f13a6644c10a1984cb39a531282d879a, type: 2}
+  modelLength: 1.6
+  smallKg: 6
+  bigKg: 14
+  condition: 8
+  pull: 1
+  stamina: 18
+  biteWindow: 1.7
+  jumpiness: 0

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Sky
+  m_Shader: {fileID: 4800000, guid: 6ad53442403c3314c97e2ae45e487d64, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CloudTex:
+        m_Texture: {fileID: 2800000, guid: 03efcf5781415c84f92a8ede066d9c9c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TexA:
+        m_Texture: {fileID: 2800000, guid: 0ec710fd3bd202844815b0b39a77f48a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TexB:
+        m_Texture: {fileID: 2800000, guid: d5073d4fee2fa574d91b0a868c7acd1f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Blend: 0.2782071
+    - _CloudBright: 1.2411487
+    - _CloudClamp: 1.5
+    - _CloudCover: 0.48
+    - _CloudPeriod: 8
+    - _CloudScale: 0.75
+    - _CloudStretch: 1
+    - _ExposureA: 0.21035571
+    - _ExposureB: 0.221314
+    - _RotationA: 80
+    - _RotationB: 80
+    - _SunSize: 0.35
+    m_Colors:
+    - _CloudWind: {r: 0.012, g: 0.005, b: 0, a: 0}
+    - _SunColor: {r: 8, g: 7.5188212, b: 6.9440103, a: 8}
+    - _SunDir: {r: -0.23379797, g: 0.63227177, b: -0.7386277, a: 0}
+    - _Tint: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

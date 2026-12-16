@@ -1,0 +1,132 @@
+# Line endings
+* text=auto eol=lf
+
+# Windows scripts
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# Unity YAML
+*.unity          text eol=lf merge=unityyamlmerge diff
+*.prefab         text eol=lf merge=unityyamlmerge diff
+*.asset          text eol=lf merge=unityyamlmerge diff
+*.mat            text eol=lf merge=unityyamlmerge diff
+*.anim           text eol=lf merge=unityyamlmerge diff
+*.controller     text eol=lf merge=unityyamlmerge diff
+*.overrideController text eol=lf merge=unityyamlmerge diff
+*.physicMaterial text eol=lf merge=unityyamlmerge diff
+*.physicsMaterial2D text eol=lf merge=unityyamlmerge diff
+*.playable       text eol=lf merge=unityyamlmerge diff
+*.mask           text eol=lf merge=unityyamlmerge diff
+*.brush          text eol=lf merge=unityyamlmerge diff
+*.flare          text eol=lf merge=unityyamlmerge diff
+*.fontsettings   text eol=lf merge=unityyamlmerge diff
+*.guiskin        text eol=lf merge=unityyamlmerge diff
+*.giparams       text eol=lf merge=unityyamlmerge diff
+*.renderTexture  text eol=lf merge=unityyamlmerge diff
+*.spriteatlas    text eol=lf merge=unityyamlmerge diff
+*.terrainlayer   text eol=lf merge=unityyamlmerge diff
+*.mixer          text eol=lf merge=unityyamlmerge diff
+*.shadervariants text eol=lf merge=unityyamlmerge diff
+*.preset         text eol=lf merge=unityyamlmerge diff
+*.lighting       text eol=lf merge=unityyamlmerge diff
+*.meta           text eol=lf merge=unityyamlmerge diff
+
+# Code / text
+*.cs          text eol=lf diff=csharp
+*.shader      text eol=lf
+*.cginc       text eol=lf
+*.hlsl        text eol=lf
+*.compute     text eol=lf
+*.shadergraph text eol=lf
+*.shadersubgraph text eol=lf
+*.vfx         text eol=lf
+*.uss         text eol=lf
+*.uxml        text eol=lf
+*.asmdef      text eol=lf
+*.asmref      text eol=lf
+*.inputactions text eol=lf
+*.json        text eol=lf
+*.md          text eol=lf
+
+# Git LFS
+# 3D models
+*.fbx   filter=lfs diff=lfs merge=lfs -text
+*.FBX   filter=lfs diff=lfs merge=lfs -text
+*.obj   filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.glb   filter=lfs diff=lfs merge=lfs -text
+*.gltf  filter=lfs diff=lfs merge=lfs -text
+*.dae   filter=lfs diff=lfs merge=lfs -text
+*.3ds   filter=lfs diff=lfs merge=lfs -text
+*.max   filter=lfs diff=lfs merge=lfs -text
+*.ma    filter=lfs diff=lfs merge=lfs -text
+*.mb    filter=lfs diff=lfs merge=lfs -text
+
+# Images / textures
+*.png  filter=lfs diff=lfs merge=lfs -text
+*.PNG  filter=lfs diff=lfs merge=lfs -text
+*.jpg  filter=lfs diff=lfs merge=lfs -text
+*.JPG  filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.tga  filter=lfs diff=lfs merge=lfs -text
+*.TGA  filter=lfs diff=lfs merge=lfs -text
+*.tif  filter=lfs diff=lfs merge=lfs -text
+*.tiff filter=lfs diff=lfs merge=lfs -text
+*.psd  filter=lfs diff=lfs merge=lfs -text
+*.PSD  filter=lfs diff=lfs merge=lfs -text
+*.exr  filter=lfs diff=lfs merge=lfs -text
+*.hdr  filter=lfs diff=lfs merge=lfs -text
+*.bmp  filter=lfs diff=lfs merge=lfs -text
+*.gif  filter=lfs diff=lfs merge=lfs -text
+*.dds  filter=lfs diff=lfs merge=lfs -text
+*.ktx  filter=lfs diff=lfs merge=lfs -text
+*.ktx2 filter=lfs diff=lfs merge=lfs -text
+*.svg  text eol=lf
+
+# Audio
+*.wav  filter=lfs diff=lfs merge=lfs -text
+*.mp3  filter=lfs diff=lfs merge=lfs -text
+*.ogg  filter=lfs diff=lfs merge=lfs -text
+*.aif  filter=lfs diff=lfs merge=lfs -text
+*.aiff filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+
+# Video
+*.mp4  filter=lfs diff=lfs merge=lfs -text
+*.mov  filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+*.avi  filter=lfs diff=lfs merge=lfs -text
+
+# Fonts
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.otf filter=lfs diff=lfs merge=lfs -text
+
+# Native plugins / libraries
+*.dll    filter=lfs diff=lfs merge=lfs -text
+*.so     filter=lfs diff=lfs merge=lfs -text
+*.a      filter=lfs diff=lfs merge=lfs -text
+*.aar    filter=lfs diff=lfs merge=lfs -text
+*.jar    filter=lfs diff=lfs merge=lfs -text
+*.bundle filter=lfs diff=lfs merge=lfs -text
+*.dylib  filter=lfs diff=lfs merge=lfs -text
+
+# Lighting / baked data
+LightingData.asset filter=lfs diff=lfs merge=lfs -text
+*.cubemap          filter=lfs diff=lfs merge=lfs -text
+*.sbsar           filter=lfs diff=lfs merge=lfs -text
+*.spm              filter=lfs diff=lfs merge=lfs -text
+
+# Archives
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.7z  filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+
+# Documents
+*.pdf  filter=lfs diff=lfs merge=lfs -text
+*.docx filter=lfs diff=lfs merge=lfs -text
+*.pptx filter=lfs diff=lfs merge=lfs -text
+
+# Terrain data
+Assets/Art/Env/Terrain/*.asset filter=lfs diff=lfs merge=lfs -text
+*.raw filter=lfs diff=lfs merge=lfs -text
